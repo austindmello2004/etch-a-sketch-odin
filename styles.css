@@ -1,0 +1,18 @@
+#container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#container div{
+    flex: 0 0 calc(100% / 16);
+    aspect-ratio: 1 / 1;
+    box-sizing: border-box;
+    border: 2px solid black;
+}
+
+#page-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
